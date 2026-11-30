@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Info</title>
+</head>
+<body>
+
+  <h1 id="heading">Student Information</h1>
+
+  <p class="info">Name: Prashanna Giri</p>
+  <p class="info">Age: 17</p>
+  <p class="info">College: PCPS College</p>
+
+  <button onclick="changeInfo()">Change Information</button>
+
+  <script>
+    let h = document.getElementById("heading");
+    let paras = document.querySelectorAll(".info");
+
+    h.innerText = "My Profile";
+    h.style.backgroundColor = "Blue";
+
+    for (let i = 0; i < paras.length; i++) {
+      paras[i].style.color = "blue";
+    }
+
+    function changeInfo() {
+      paras[0].innerText = "Name: Prajwal Giri";
+      paras[1].innerText = "Age: 18";
+      paras[2].innerText = "College: PCPS College";
+    }
+  </script>
+
+</body>
+</html>

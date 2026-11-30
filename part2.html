@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Practice Page</title>
+</head>
+<body>
+
+  <div>
+    <h1 id="pageTitle" onclick="makeBgLightBlue()">Welcome to JavaScript DOM</h1>
+    <p id="statusLine">I am learning DOM manipulation</p>
+  </div>
+
+  <div>
+    <label for="userNameBox">Your Name:</label>
+    <input type="text" id="userNameBox" placeholder="Type name here">
+  </div>
+
+  <br>
+
+  <div>
+    <button onclick="greetUser()">Submit</button>
+    <button onclick="makeTitleRed()">Change Colour</button>
+    <button onclick="toggleStatus()">Hide/Show</button>
+  </div>
+
+  <script>
+    let pageTitle = document.getElementById("pageTitle");
+    let statusLine = document.getElementById("statusLine");
+    let userNameBox = document.getElementById("userNameBox");
+
+    function greetUser() {
+      statusLine.innerText = "Hello, " + userNameBox.value + "!";
+    }
+
+    function makeTitleRed() {
+      pageTitle.style.color = "red";
+    }
+
+    function toggleStatus() {
+      if (statusLine.style.display === "none") {
+        statusLine.style.display = "block";
+      } else {
+        statusLine.style.display = "none";
+      }
+    }
+
+    function makeBgLightBlue() {
+      document.body.style.backgroundColor = "lightblue";
+    }
+  </script>
+
+</body>
+</html>
